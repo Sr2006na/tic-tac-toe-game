@@ -143,5 +143,4 @@ Sreenu Giri Kp
 
 Built as a beginner Python project to strengthen programming fundamentals.
 
-```
-```
+
