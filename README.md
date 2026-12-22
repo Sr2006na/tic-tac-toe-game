@@ -135,9 +135,7 @@ python-tic-tac-toe/
 
 ### 👨‍💻 Author
 
-Sreenu
-
-BCA (Hons) Student | Exploring Python and Software Development
+Sreenu Giri Kp
 
 [GitHub Profile](https://github.com/Sr2006na) 
 
