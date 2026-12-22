@@ -139,7 +139,7 @@ Sreenu
 
 BCA (Hons) Student | Exploring Python and Software Development
 
-[GitHub Profile](https://github.com/YOUR-USERNAME?utm_source=chatgpt.com)
+[GitHub Profile](https://github.com/Sr2006na) 
 
 ⭐ If you find this project interesting, consider giving the repository a star!
 
