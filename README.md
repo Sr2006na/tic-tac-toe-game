@@ -1,5 +1,4 @@
 
-````markdown
 # 🎮 Tic-Tac-Toe Game in Python
 
 A simple console-based Tic-Tac-Toe game built with Python, where you can challenge the computer in the classic 3×3 strategy game.
@@ -37,14 +36,14 @@ The project was developed to practise fundamental Python programming concepts an
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/python-tic-tac-toe.git
-
+git clone https://github.com/Sr2006na/tic-tac-toe-game.git
+```
 
 2\. Navigate to the project directory
 
 ```bash
-cd python-tic-tac-toe
-```
+cd tic-tac-toe-game
+````
 
 3\. Run the game
 
