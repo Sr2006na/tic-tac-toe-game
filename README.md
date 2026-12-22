@@ -38,7 +38,7 @@ The project was developed to practise fundamental Python programming concepts an
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/python-tic-tac-toe.git
-````
+
 
 2\. Navigate to the project directory
 
